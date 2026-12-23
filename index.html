@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — ASLAM T H</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#home" aria-label="Portfolio home">A<span>.</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a class="contact-link" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="intro">
+      <p class="eyebrow"><span class="line"></span> PORTFOLIO</p>
+      <h1>ASLAM<br>T H<span>.</span></h1>
+      <p class="summary"> Architectural Designer, crafting climate-responsive, human-centered spaces‍  ‍with disciplined technical craft. Translates client briefs into code-aware, cost-conscious execution packages using Revit/CAD workflows and high-clarity renders.</p>
+      <a class="work-link" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
+    </div>
+    <figure class="portrait">
+      <div class="portrait-art"><img src="profile.png" alt="Profile portrait"></div>
+      <figcaption><span></span><span></span></figcaption>
+    </figure>
+  </section>
+  <section class="section about" id="about" aria-labelledby="about-title">
+    <p class="eyebrow"><span class="line"></span> BACKGROUND</p>
+    <h2 id="about-title">About<span>.</span></h2>
+    <div class="about-grid">
+      <div class="about-block skills-block">
+        <h3>Skills</h3>
+        <ul class="skill-list">
+          <li>3ds Max</li><li>SketchUp</li><li>Revit</li><li>AutoCAD</li>
+          <li>2D Drafting</li><li>3D Modeling</li><li>Rendering</li>
+          <li>Space Planning</li><li>Basic Architectural Design</li>
+        </ul>
+      </div>
+      <div class="about-block">
+        <h3>Education</h3>
+        <div class="education-entry">
+          <span class="year">2026</span>
+          <h4>Master Diploma in Architecture</h4>
+          <p>Cadd International, Thrissur, Kerala</p>
+        </div>
+        <div class="education-entry">
+          <span class="year">2020</span>
+          <h4>Bachelor of Commerce (B. Com), Finance</h4>
+          <p>University of Calicut, Kerala</p>
+        </div>
+      </div>
+      <div class="about-block personal-block">
+        <h3>Personal Details</h3>
+        <dl>
+          <div><dt>Date of birth</dt><dd>28 July 1999</dd></div>
+          <div><dt>Nationality</dt><dd>Indian</dd></div>
+          <div><dt>Languages</dt><dd>English, Malayalam, Tamil</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+  <section class="gallery" id="projects" aria-label="Project gallery">
+    <div class="gallery-backdrop" aria-hidden="true"></div>
+    <div class="gallery-top">
+      <div>
+        <p class="eyebrow"><span class="line"></span> SELECTED WORK</p>
+        <h2>Projects<span>.</span></h2>
+      </div>
+      <div class="categories" aria-label="Project categories">
+        <button type="button" data-category="max" aria-pressed="true">3DS Max</button>
+        <button type="button" data-category="revit" aria-pressed="false">Revit</button>
+        <button type="button" data-category="sketchup" aria-pressed="false">SketchUp</button>
+        <button type="button" data-category="interior" aria-pressed="false">Interior</button>
+      </div>
+    </div>
+    <div class="gallery-stage">
+      <img class="gallery-image" src="projects/max-01.jpg" alt="Traditional residential architectural render">
+      <p class="gallery-empty" hidden>No projects added in this category yet.</p>
+    </div>
+    <div class="gallery-bottom">
+      <div aria-live="polite" class="gallery-caption"><span class="gallery-count">01 / 03</span><h3>Traditional residence</h3></div>
+      <div class="gallery-controls">
+        <button type="button" class="previous" aria-label="Previous project">←</button>
+        <button type="button" class="next" aria-label="Next project">→</button>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="contact">
+    <p class="eyebrow"><span class="line"></span> GET IN TOUCH</p>
+    <h2>Contact<span>.</span></h2>
+    <div class="contact-details">
+      <a href="tel:+971558834177"><span>Phone</span>+971541541685</a>
+      <a href="mailto:aslamtheruvath4@gmail.com"><span>Email</span>aslamtheruvath4@gmail.com</a>
+      <p><span>Location</span>Dubai, UAE</p>
+    </div>
+  </section>
+</main>
+<footer>© <span id="year"></span> Your Name</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="gallery.js"></script>
+</body>
+</html>
+
+
+
+
+
+
